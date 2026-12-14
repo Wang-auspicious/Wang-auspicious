@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="985" height="530" viewBox="0 0 985 530" font-family="Consolas, monospace" font-size="16" fill="#c9d1d9" xml:space="preserve" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="550" viewBox="0 0 985 550" font-family="Consolas, monospace" font-size="16" fill="#c9d1d9" xml:space="preserve" role="img" aria-labelledby="title description">
 <title id="title">Wang-auspicious | GitHub profile</title>
-<desc id="description">Undergraduate working on computer vision, domain-specific LLM training, and computer-use agents. Python and TypeScript. Agent tool: Claude Code. Focus on ideas, aesthetics, and human connections. Leave the rest to AI.</desc>
-<style>.key{fill:#ffa657}.value{fill:#a5d6ff}.cc{fill:#616e7f}text,tspan{white-space:pre}</style>
-<rect width="985" height="530" rx="15" fill="#161b22"/>
+<desc id="description">Undergraduate working on computer vision, domain-specific LLM training, and computer-use agents. Python and TypeScript. Agent tool: Claude Code. Focus on ideas, aesthetics, and human connections. Leave the rest to AI. GitHub source changes: 1,630,243 lines added and 661,192 lines deleted.</desc>
+<style>.key{fill:#ffa657}.value{fill:#a5d6ff}.add{fill:#3fb950}.del{fill:#ff7b72}.cc{fill:#616e7f}text,tspan{white-space:pre}</style>
+<rect width="985" height="550" rx="15" fill="#161b22"/>
 <g id="ascii-portrait" font-size="13.3" aria-label="ASCII portrait of Wang-auspicious">
 <text x="19" y="31.0" textLength="352" lengthAdjust="spacingAndGlyphs">                   ;|;                          </text>
 <text x="19" y="45.1" textLength="352" lengthAdjust="spacingAndGlyphs">               j%@Mj,,,ij!   ;i|;               </text>
@@ -56,11 +56,13 @@
 <text x="390" y="390"><tspan class="cc">. </tspan><tspan class="value">Focus on ideas, aesthetics, and human connections.</tspan></text>
 <text x="390" y="410"><tspan class="cc">. </tspan><tspan class="value">Leave the rest to AI.</tspan></text>
 <text x="390" y="450">- GitHub Stats <tspan class="cc">--------------------------------------------------</tspan></text>
-<text x="390" y="470"><tspan class="cc">. </tspan><tspan class="key">Public Repos</tspan>: <tspan class="cc">...........</tspan><tspan x="652" text-anchor="end" class="value">52</tspan></text>
+<text x="390" y="470"><tspan class="cc">. </tspan><tspan class="key">Public Repos</tspan>: <tspan class="cc">...........</tspan><tspan x="652" text-anchor="end" class="value">58</tspan></text>
 <text x="665" y="470" class="cc">|</text>
-<text x="682" y="470"><tspan class="cc">. </tspan><tspan class="key">Stars</tspan>: <tspan class="cc">....................</tspan><tspan x="965" text-anchor="end" class="value">430</tspan></text>
+<text x="682" y="470"><tspan class="cc">. </tspan><tspan class="key">Stars</tspan>: <tspan class="cc">....................</tspan><tspan x="965" text-anchor="end" class="value">443</tspan></text>
 <text x="390" y="490"><tspan class="cc">. </tspan><tspan class="key">Followers</tspan>: <tspan class="cc">...............</tspan><tspan x="652" text-anchor="end" class="value">6</tspan></text>
 <text x="665" y="490" class="cc">|</text>
 <text x="682" y="490"><tspan class="cc">. </tspan><tspan class="key">Following</tspan>: <tspan class="cc">..................</tspan><tspan x="965" text-anchor="end" class="value">7</tspan></text>
-<text x="965" y="510" text-anchor="end" class="cc" font-size="12">Public stats as of 2026-11-21</text>
+<text x="390" y="510"><tspan class="cc">. </tspan><tspan class="key">Lines of Code</tspan>: <tspan class="cc">..................</tspan></text>
+<text x="965" y="510" text-anchor="end">(<tspan class="add">+1,630,243</tspan>, <tspan class="del">−661,192</tspan>)</text>
+<text x="965" y="530" text-anchor="end" class="cc" font-size="12">Stats as of 2026-12-14</text>
 </svg>
